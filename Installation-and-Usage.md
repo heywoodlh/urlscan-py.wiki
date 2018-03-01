@@ -70,7 +70,7 @@ This will print the scan with the associated UUID to STDOUT. The `--uuid` flag c
 
 `urlscan retrieve --uuid UUID --dir DIRECTORY`
 
-By default, scans will be saved to the directory `.urlscasaved_scans`. Change this by using the `--dir` flag and specifying a different directory.
+By default, scans will be saved to the directory `.urlsaved_scans`. Change this by using the `--dir` flag and specifying a different directory.
 
 
 #### Save screenshot file:
